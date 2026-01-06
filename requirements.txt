@@ -1,0 +1,13 @@
+python-dotenv
+langchain
+langchain-community
+langchain-openai
+openai
+langchain-ollama
+langchain
+langchain-community
+langchain-openai
+faiss-cpu
+sentence-transformers
+streamlit
+fastapi

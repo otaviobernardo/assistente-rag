@@ -1,0 +1,67 @@
+GUIA INTERNO DA EMPRESA – POLÍTICAS, DIREITOS E PROCEDIMENTOS
+
+Este guia tem como finalidade orientar colaboradores, estagiários e prestadores de serviço sobre as políticas internas, normas de conduta e procedimentos operacionais da empresa. O cumprimento destas diretrizes é obrigatório e contribui para um ambiente de trabalho seguro, organizado e profissional.
+
+================================================================
+
+POLÍTICA DE FÉRIAS PARA COLABORADORES
+Todo colaborador contratado sob regime CLT tem direito a 30 dias corridos de férias após completar 12 meses de trabalho, conforme a legislação vigente. As férias podem ser fracionadas em até três períodos, desde que um deles tenha no mínimo 14 dias corridos e os demais não sejam inferiores a 5 dias cada. O colaborador deve solicitar as férias com antecedência mínima de 30 dias por meio do sistema interno, estando a concessão sujeita à aprovação do gestor imediato e às necessidades operacionais da empresa.
+
+Durante o período de férias, o colaborador não deve acessar sistemas corporativos, responder e-mails institucionais ou executar atividades profissionais, salvo em casos excepcionais previamente autorizados.
+
+----------------------------------------------------------------
+
+POLÍTICA DE RECESSO PARA ESTAGIÁRIOS
+Estagiários têm direito a recesso remunerado de 30 dias a cada 12 meses de estágio, conforme a Lei do Estágio. Quando o período de estágio for inferior a 12 meses, o recesso será concedido de forma proporcional. Sempre que possível, o recesso deve coincidir com o período de férias escolares. O pedido deve ser formalizado junto ao supervisor responsável com antecedência mínima de 15 dias.
+
+----------------------------------------------------------------
+
+POLÍTICA DE SENHAS E SEGURANÇA DA INFORMAÇÃO
+As senhas utilizadas para acesso aos sistemas corporativos são de uso pessoal e intransferível. É expressamente proibido o compartilhamento de senhas entre colaboradores. As senhas devem ser alteradas a cada 90 dias e precisam conter, no mínimo, oito caracteres, incluindo letras maiúsculas, letras minúsculas, números e caracteres especiais.
+
+A reutilização das últimas cinco senhas é bloqueada automaticamente pelo sistema. O colaborador é responsável por manter suas credenciais seguras e por evitar o acesso aos sistemas a partir de dispositivos públicos ou não confiáveis.
+
+----------------------------------------------------------------
+
+EXPIRAÇÃO, BLOQUEIO E RECUPERAÇÃO DE SENHAS
+Após cinco tentativas consecutivas de login incorreto, a conta do usuário será bloqueada automaticamente por motivos de segurança. Para desbloqueio, o colaborador deverá abrir um chamado junto ao setor de Tecnologia da Informação (TI). Senhas expiradas impedem o acesso aos sistemas corporativos até que uma nova senha seja cadastrada pelo próprio usuário ou com auxílio do suporte técnico.
+
+----------------------------------------------------------------
+
+POLÍTICA DE ACESSO A SISTEMAS
+O acesso aos sistemas internos é concedido de acordo com o cargo, função e responsabilidades do colaborador. Nenhum usuário deve possuir permissões além das estritamente necessárias para a execução de suas atividades. Solicitações de criação, alteração ou remoção de acessos devem ser realizadas por meio do sistema de chamados, contendo justificativa e aprovação do gestor responsável.
+
+----------------------------------------------------------------
+
+POLÍTICA DE TRABALHO REMOTO E MODELO HÍBRIDO
+O trabalho remoto ou híbrido pode ser autorizado mediante avaliação do gestor imediato e da área de Recursos Humanos. O colaborador deve manter disponibilidade durante o horário comercial, participar de reuniões online quando solicitado e garantir conexão estável à internet. A empresa não se responsabiliza por problemas técnicos decorrentes de infraestrutura doméstica inadequada.
+
+----------------------------------------------------------------
+
+HORÁRIO DE TRABALHO E CONTROLE DE PONTO
+O horário padrão de trabalho é das 9h às 18h, com intervalo de uma hora para almoço. O registro de ponto é obrigatório e deve refletir fielmente os horários de entrada, saída e intervalos. Atrasos, faltas ou saídas antecipadas devem ser comunicados previamente ao gestor. O descumprimento recorrente pode resultar em advertências.
+
+----------------------------------------------------------------
+
+POLÍTICA DE USO DE EQUIPAMENTOS CORPORATIVOS
+Os equipamentos fornecidos pela empresa, como notebooks, monitores, celulares e periféricos, destinam-se exclusivamente ao uso profissional. É responsabilidade do colaborador zelar pela conservação desses equipamentos. Em caso de perda, roubo ou dano, o fato deve ser comunicado imediatamente ao gestor e ao setor responsável.
+
+----------------------------------------------------------------
+
+POLÍTICA DE CONFIDENCIALIDADE E PROTEÇÃO DE DADOS
+Todas as informações internas, dados de clientes, fornecedores e documentos estratégicos são confidenciais. É proibida a divulgação, compartilhamento ou armazenamento desses dados em plataformas não autorizadas. O descumprimento desta política pode resultar em sanções disciplinares e medidas legais cabíveis.
+
+----------------------------------------------------------------
+
+CONDUTA PROFISSIONAL E USO DE RECURSOS INTERNOS
+Espera-se que todos os colaboradores mantenham postura ética e profissional no ambiente de trabalho. O uso de e-mail corporativo, sistemas internos e ferramentas de comunicação deve ser restrito a atividades relacionadas à empresa. Conteúdos ofensivos, discriminatórios ou inadequados são expressamente proibidos.
+
+----------------------------------------------------------------
+
+SUPORTE TÉCNICO E ABERTURA DE CHAMADOS
+Problemas técnicos devem ser registrados por meio do sistema interno de chamados. O chamado deve conter descrição clara do problema, sistemas afetados, horário da ocorrência e, quando possível, evidências como capturas de tela. O tempo de resposta varia conforme a criticidade do incidente.
+
+----------------------------------------------------------------
+
+DISPOSIÇÕES FINAIS
+Este guia poderá ser atualizado a qualquer momento, sem aviso prévio. É responsabilidade de todos os colaboradores manter-se atualizados quanto às políticas vigentes. O não cumprimento das diretrizes aqui estabelecidas pode resultar em medidas disciplinares conforme as normas internas da empresa.
